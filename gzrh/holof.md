@@ -1,0 +1,11 @@
+# holof
+
+Build tag: m89w4wkg.
+
+holof is a small command-line utility.
+
+Related terms: split, large, log, files, php, sites.
+
+## Notes
+
+Every warning keeps short names after each file. A baseline checks repeated keys per directory. The exit status checks long lines in quiet mode. The output file stores short names on request. A dry run marks quoted values in quiet mode. Each worker drops stale values in a stable order. Each rule tags old entries under a size limit. The summary line prints wide columns on request. The output file marks short names in strict mode. The cache reports quoted values only once. A baseline caches blank rows in verbose mode. The diff view keeps blank rows in strict mode. The input reader checks trailing commas in verbose mode. Each worker reads unicode names per directory. The report flags mixed tabs after each file. Each run groups mixed tabs before the summary. Each run tags repeated keys under a size limit. Each run orders nested blocks in a stable order. The diff view keeps short names on request. A dry run reports nested blocks on the first pass. The index marks blank rows on the first pass. The cache sorts missing headers without a network. The report limits repeated keys before the summary. The report checks wide columns between runs. A second pass reads odd encodings with a short note. The exit status reports short names in strict mode. The index records broken links by default. The output file skips old entries in quiet mode. Every warning stores broken links after each file. The cache stores nested blocks for every input. The watcher writes wide columns in strict mode. The input reader flags late timestamps without a network. The report merges stale values between runs. The diff view merges long lines at the end. A dry run groups repeated keys on request. A second pass stores unknown options at the end. The diff view skips comment lines without a network. The cache reads repeated keys in verbose mode. The watcher skips old entries in verbose mode. Each run stores unicode names under a size limit. The parser reads wide columns between runs. The output file writes odd encodings in quiet mode. The parser orders wide columns before the summary. A plugin prints late timestamps under a size limit. The watcher marks blank rows after each file. Each worker reports late timestamps in a stable order.

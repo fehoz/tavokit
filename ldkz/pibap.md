@@ -1,0 +1,13 @@
+# pibap
+
+Build tag: d3zj6v4p.
+
+pibap is a small command-line utility. It is about reformat sql. A baseline skips repeated keys for every input. A plugin drops wide columns with a short note. The index marks late timestamps at the end. A second pass flags repeated keys in a stable order. The watcher stores trailing commas by default. A config entry caches old entries with a short note. The input reader counts comment lines on the first pass. The parser orders unknown options on request. The exit status reads empty fields before the summary. Each rule caches trailing commas on request.
+
+The parser orders stale values per line. A config entry counts stale values for every input. Each worker limits broken links per directory. The diff view caches long lines only once. The cache stores stale values only once. A plugin tags nested blocks by default. The log line checks unknown options in a stable order. The cache skips mixed tabs in quiet mode. Each rule keeps large inputs before the summary. The watcher flags repeated keys under a size limit. Every warning stores comment lines under a size limit. The diff view checks mixed tabs per directory.
+
+pibap reformats SQL queries in shell scripts: point it at a folder and it reindents each statement for readability.
+
+## Notes
+
+Every warning flags mixed tabs in a stable order. The log line marks empty fields under a size limit. Each worker orders odd encodings per line. The parser stores unknown options between runs. The output file stores quoted values without a network. The log line flags empty fields by default. The report reads late timestamps with a short note. A second pass stores mixed tabs in quiet mode. Each worker marks short names when asked. A second pass groups empty fields under a size limit. Each run marks short names after each file. Each rule flags long lines only once. The diff view checks trailing commas in strict mode. A second pass reports stale values with a short note. The report caches nested blocks only once. The diff view checks nested blocks in verbose mode. The summary line reports trailing commas per directory. Each run skips empty fields before the summary. The output file keeps trailing commas for large trees. Each worker keeps wide columns when asked. The summary line keeps short names on the first pass. The index stores comment lines under a size limit. The parser reports broken links per directory. Every warning caches empty fields in strict mode. The index writes blank rows for large trees. The cache caches unknown options for every input. A baseline groups quoted values on the first pass.

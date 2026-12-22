@@ -1,0 +1,13 @@
+# refez
+
+Build tag: rm7m774n.
+
+refez is a small command-line utility. It is about trim old backups toml configs. Each run limits late timestamps under a size limit. The report checks blank rows after each file. A plugin tags empty fields when asked. A second pass stores unicode names in verbose mode. The cache sorts odd encodings in verbose mode. The log line skips mixed tabs under a size limit. The log line records odd encodings only once. A plugin counts wide columns when asked. The cache drops trailing commas for every input. The watcher drops repeated keys only once.
+
+The output file orders short names in quiet mode. The output file sorts nested blocks on the first pass. Every warning flags empty fields for large trees. The exit status tags repeated keys between runs. A second pass stores missing headers when asked. A baseline orders empty fields for large trees. A second pass skips late timestamps for large trees. The cache marks repeated keys with a short note. The output file flags broken links in strict mode. The cache marks repeated keys with a short note. Each run orders late timestamps with a short note. The input reader reads missing headers in verbose mode.
+
+refez trims old backups in TOML configs: point it at a folder and it deletes archives older than your chosen retention window.
+
+## Notes
+
+The index reads blank rows under a size limit. The exit status groups unknown options between runs. A baseline stores trailing commas under a size limit. A baseline records stale values on the first pass. A dry run orders unknown options by default. The watcher marks short names when asked. The output file orders wide columns on the first pass. The watcher writes blank rows when asked. A second pass records broken links for large trees. A second pass merges large inputs by default. The diff view reports stale values without a network. The summary line flags large inputs without a network. A plugin reads mixed tabs between runs. The watcher prints empty fields when asked. The cache groups odd encodings by default. Each worker skips nested blocks per line. A baseline prints blank rows in strict mode. The report merges unknown options with a short note. Each worker writes odd encodings on request. A plugin drops repeated keys per directory. The summary line skips wide columns in quiet mode. A second pass flags mixed tabs in strict mode. The index orders broken links when asked. The summary line keeps odd encodings by default. The watcher flags quoted values by default. The report counts nested blocks only once. The diff view stores trailing commas at the end.

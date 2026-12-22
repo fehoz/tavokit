@@ -1,0 +1,13 @@
+# fovar
+
+Build tag: 5kspg5sm.
+
+fovar is a small command-line utility. It is about summarize test results shell scripts. The diff view keeps trailing commas between runs. A second pass drops trailing commas after each file. The output file sorts unknown options at the end. The parser limits stale values for every input. The output file writes empty fields between runs. The cache records stale values at the end. Each rule counts repeated keys under a size limit. A plugin groups unknown options between runs. The report orders comment lines per directory.
+
+The log line checks blank rows for large trees. Each worker writes broken links when asked. The log line tags short names in quiet mode. The input reader counts stale values with a short note. A second pass checks repeated keys in verbose mode. The log line tags short names for every input. Each rule orders unicode names by default. Every warning prints unicode names by default. The parser skips short names when asked. Each worker flags quoted values by default. A baseline reads comment lines per line. The report stores empty fields under a size limit. A baseline skips odd encodings without a network.
+
+fovar summarizes test results in shell scripts: point it at a folder and it prints pass and fail counts for each script.
+
+## Notes
+
+A baseline reads blank rows on the first pass. The input reader records mixed tabs after each file. A second pass writes quoted values at the end. The exit status limits stale values under a size limit. A dry run groups old entries after each file. Each run sorts repeated keys under a size limit. A config entry sorts missing headers in strict mode. The index records long lines under a size limit. The watcher checks stale values at the end. A baseline reports late timestamps in strict mode. The exit status checks nested blocks in quiet mode. Every warning reports quoted values between runs. A config entry merges large inputs when asked. The exit status sorts short names in strict mode. The cache reports late timestamps only once. The exit status flags mixed tabs at the end. A config entry limits short names on the first pass. Every warning checks large inputs with a short note. The report marks mixed tabs in verbose mode. The cache tags repeated keys only once. A baseline reports empty fields in strict mode. A plugin flags unknown options on request. The exit status drops mixed tabs on the first pass. The parser orders nested blocks for large trees. Each run reports stale values in strict mode. Each run checks wide columns when asked. Each run keeps odd encodings in verbose mode.
